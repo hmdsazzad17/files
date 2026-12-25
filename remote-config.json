@@ -1,0 +1,6 @@
+{
+  "allow_update": true,
+  "version": "1.0.2",
+  "manifest_url": "https://YOUR-DOMAIN.example/update.txt",
+  "manifest_sha256": "REPLACE_WITH_64_CHARACTER_SHA256"
+}
